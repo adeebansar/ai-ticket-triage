@@ -2,7 +2,7 @@
 
 Triage IT service-desk tickets the way a service-management team does — score each one for **severity, priority, SLA risk, and the queue it should route to**, with the owning team and a recommended next action — then validate the routing against a labelled gold set.
 
-> **Live demo:** _add your Streamlit Cloud link here after deploy_
+> **Live demo:** **https://ai-ticket-triage-87b6kxfhbygcpauecdjzti.streamlit.app**
 > **Built with:** Python · pandas · Streamlit · pytest — **rules-based, no external APIs, no keys; runs fully offline.**
 
 ---
@@ -31,8 +31,8 @@ Premium dark layout: KPIs, severity mix (critical → low), routing destinations
 ## Quickstart
 
 ```bash
-git clone https://github.com/adeebansar/AI-Ticket-Triage-Routing.git
-cd AI-Ticket-Triage-Routing
+git clone https://github.com/adeebansar/ai-ticket-triage.git
+cd ai-ticket-triage
 
 python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
